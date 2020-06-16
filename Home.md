@@ -4,10 +4,10 @@ Welcome to the BlockBuilder wiki!
 
 A standard scene in BlockBuilder includes multiples elements:
 
-* Plane
-* Grid
-* Selector
-* Blocks
+* [Plane](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Plane)
+* [Grid](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Grid)
+* [Selector](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Selector)
+* [Block](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Block)
 
 ### Toolbar
 
