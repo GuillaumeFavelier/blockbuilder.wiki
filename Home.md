@@ -1,12 +1,14 @@
-Welcome to the blockbuilder wiki!
+Welcome to the BlockBuilder wiki!
 
-A standard scene in BlockBuider includes multiples elements:
+### Basic
+
+A standard scene in BlockBuilder includes multiples elements:
 
 * Plane
 * Grid
 * Selector
 * Blocks
 
-Features:
+### Toolbar
 
 [![build](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/build.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Build)
