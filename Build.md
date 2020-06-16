@@ -1,3 +1,7 @@
+![build](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/build.svg)
+
+This button enables the `Build` mode.
+
 ### Add a block
 
 1) Be sure that the `Build` mode is selected on the top left
