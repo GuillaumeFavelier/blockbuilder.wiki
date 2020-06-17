@@ -5,7 +5,7 @@ This button enables the `Build` mode.
 ### Add a block
 
 1) Be sure that the `Build` mode is selected in the toolbar
-2) Hover the `Selector` on a `Grid` cell with the mouse
+2) Hover the `Selector` on a `Grid` cell using the mouse
 3) Click with the mouse left button
 
 ![output](https://user-images.githubusercontent.com/18143289/84814610-02bc0d80-b012-11ea-9252-45e773e7c8f7.gif)
@@ -13,7 +13,7 @@ This button enables the `Build` mode.
 ### Add a sequence of blocks
 
 1) Be sure that the `Build` mode is selected in the toolbar
-2) Hover the `Selector` on a `Grid` cell with the mouse
+2) Hover the `Selector` on a `Grid` cell using the mouse
 3) Press the mouse left button to start adding block
 4) Move the `Selector` over the grid
 5) Release the mouse left button to finish
