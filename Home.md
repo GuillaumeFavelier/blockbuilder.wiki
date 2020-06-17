@@ -13,5 +13,6 @@ A standard scene in BlockBuilder includes multiples elements:
 
 Click on an icon to move to the corresponding description:
 
+[![image](https://user-images.githubusercontent.com/18143289/84930410-80931e00-b0d1-11ea-89d2-9279e4581ee4.png)]((https://github.com/GuillaumeFavelier/blockbuilder/wiki/Color)
 [![build](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/build.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Build)
 [![delete](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/delete.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Delete)
