@@ -8,4 +8,4 @@ This button enables the `Delete` mode.
 2) Hover the `Selector` on a `Block` with the mouse
 3) Click with the mouse left button
 
-![delete1](https://user-images.githubusercontent.com/18143289/84901792-3fd4de00-b0ac-11ea-841c-8835373200ee.gif)
+![delete1](https://user-images.githubusercontent.com/18143289/84902221-cee1f600-b0ac-11ea-95b9-8f34701aa1d9.gif)
