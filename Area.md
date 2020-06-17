@@ -2,7 +2,7 @@
 
 This button enables the `Area` selection. It is fully compatible with `Build` or `Delete` mode
 
-### Select a 2D area
+### 2D selection
 
 1) Be sure that the `Area` selection is enabled in the toolbar
 2) Select either `Build` or `Delete` mode
