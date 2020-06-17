@@ -17,3 +17,4 @@ Click on an icon to move to the corresponding description:
 [![build](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/build.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Build)
 [![delete](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/delete.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Delete)
 [![area](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/area.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Area)
+[![edges](https://raw.githubusercontent.com/GuillaumeFavelier/blockbuilder/master/blockbuilder/icons/edges.svg)](https://github.com/GuillaumeFavelier/blockbuilder/wiki/Edges)
