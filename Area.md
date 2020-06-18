@@ -11,7 +11,7 @@ This button enables the `Area` selection. It is fully compatible with `Build` or
 4) Move the `Selector` over the grid
 5) Release the mouse left button to finish
 
-![area1](https://user-images.githubusercontent.com/18143289/84932710-019fe480-b0d5-11ea-936f-670368998166.gif)
+![area1](resources/area1.gif)
 
 ### 3D selection (advanced)
 
@@ -23,4 +23,4 @@ This button enables the `Area` selection. It is fully compatible with `Build` or
 5) Use the mouse wheel to expand the selection on the third dimension
 6) Release the mouse left button to finish
 
-![area2](https://user-images.githubusercontent.com/18143289/84933273-ef727600-b0d5-11ea-9676-4d010185d066.gif)
+![area2](resources/area2.gif)
