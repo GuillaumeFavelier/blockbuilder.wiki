@@ -8,7 +8,7 @@ This button enables the `Build` mode.
 2) Hover the `Selector` on a `Grid` cell using the mouse
 3) Click with the mouse left button
 
-![output](https://user-images.githubusercontent.com/18143289/84814610-02bc0d80-b012-11ea-9252-45e773e7c8f7.gif)
+![build1](resources/build1.gif)
 
 ### Add a sequence of blocks
 
@@ -18,4 +18,4 @@ This button enables the `Build` mode.
 4) Move the `Selector` over the grid
 5) Release the mouse left button to finish
 
-![output](https://user-images.githubusercontent.com/18143289/84816799-ae665d00-b014-11ea-8e50-10e9a871175c.gif)
+![build2](resources/build2.gif)
