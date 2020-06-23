@@ -2,7 +2,7 @@ Welcome to the BlockBuilder wiki!
 
 ### Basic
 
-A standard scene in BlockBuilder includes multiples elements:
+A standard scene in BlockBuilder includes multiple elements:
 
 * [Plane][1]
 * [Grid][2]
